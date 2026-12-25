@@ -20,4 +20,5 @@ Open http://localhost:3000. Run `npm run build` to verify the production build.
 - My Plan route scaffold
 - Live workout cards with loading and retry states
 
-Workout details, plan management, persistence and sorting are planned for later milestones.
+Workout detail pages include specifications and instructions. Plan management, persistence and sorting are planned for later milestones.
+

@@ -68,3 +68,32 @@ h2{font-size:clamp(36px,4vw,56px);margin:12px 0 5px}
 @media(max-width:960px){.workout-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.workout-grid{grid-template-columns:1fr;gap:14px}}
 @media(prefers-reduced-motion:reduce){.spin{animation:none}}
+
+.detail-page{padding:28px 0 72px}
+.back-link{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-size:14px;font-weight:700;margin-bottom:22px}
+.back-link:hover{color:var(--lime)}
+.detail-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:32px;align-items:start}
+.detail-visual{overflow:hidden;border:1px solid #353c30;border-radius:16px;background:#293123;aspect-ratio:1/1;position:sticky;top:20px}
+.detail-visual img{display:block;width:100%;height:100%;object-fit:cover}
+.detail-info h1{font-size:clamp(35px,4.2vw,64px);text-transform:uppercase;margin:12px 0}
+.detail-description{color:var(--muted);font-size:17px;line-height:1.6}
+.spec-panel{border:1px solid #353c30;border-radius:13px;background:#191d18;padding:20px;margin-top:22px}
+.spec-panel h2,.instructions h2{font-size:23px;margin:0 0 12px}
+.spec-panel dl{margin:0}
+.spec-panel dl div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #30372c}
+.spec-panel dl div:last-child{border:0;padding-bottom:0}
+.spec-panel dt{font-size:12px;text-transform:uppercase;letter-spacing:1px;font-weight:700;color:var(--muted)}
+.spec-panel dd{margin:0;text-align:right;font-size:14px;font-weight:700}
+.instructions{margin-top:24px}
+.instructions h2{display:flex;align-items:center;gap:9px}
+.instructions h2 svg{color:var(--lime)}
+.instructions ol{list-style:none;margin:0;padding:0}
+.instructions li{display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid #30372c}
+.instructions li span{color:var(--lime);font-weight:800;font-size:13px}
+.instructions li p{margin:0;color:#c5cbbf;font-size:15px;line-height:1.5}
+.detail-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:20px}
+.detail-actions .cta{margin:0}
+.secondary-action{display:inline-flex;align-items:center;gap:10px;border:1px solid #51584a;border-radius:8px;padding:14px 18px;font-size:14px;font-weight:700}
+.detail-actions button:disabled{opacity:.65;cursor:not-allowed}
+.action-note{font-size:13px;color:var(--muted);margin-top:10px}
+@media(max-width:800px){.detail-layout{grid-template-columns:1fr;gap:20px}.detail-visual{position:static;aspect-ratio:16/10}}

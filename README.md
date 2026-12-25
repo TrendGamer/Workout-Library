@@ -17,9 +17,10 @@ Open http://localhost:3000. Run `npm run build` to verify the production build.
 - Plan and saved count badges
 - Training hero with custom barbell illustration
 - Browse button linking to the library section
-- My Plan route scaffold
+- My Plan dashboard with live metrics, tabs and workout controls
 - Live workout cards with loading and retry states
 
-Workout detail pages include specifications and instructions. Plan and save actions now persist on this device, with live badges and toast feedback. The My Plan list and sorting are planned for later milestones.
+Workout detail pages include specifications and instructions. Plan and save actions now persist on this device, with live badges and toast feedback. The dashboard supports marking lifts done and removing planned or saved workouts. Sorting is planned for a later milestone.
+
 
 

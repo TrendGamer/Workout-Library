@@ -103,3 +103,29 @@ h2{font-size:clamp(36px,4vw,56px);margin:12px 0 5px}
 .toast button{cursor:pointer;color:var(--muted);padding:3px}
 .detail-actions button:disabled{opacity:.65;cursor:not-allowed}
 @media(max-width:580px){.toast{bottom:16px;right:16px}}
+
+.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
+.metric-card{display:flex;align-items:center;gap:14px;padding:20px;border:1px solid #353c30;border-radius:14px;background:#191d18}
+.metric-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:#303b22;color:var(--lime)}
+.metric-card div{display:flex;flex-direction:column;gap:3px}
+.metric-card div span{font-size:13px;font-weight:700;color:var(--muted)}
+.metric-card strong{font-size:28px;line-height:1.1}
+.plan-tabs{display:flex;gap:8px;border-bottom:1px solid #353c30;padding-bottom:12px}
+.plan-tabs button{padding:10px 16px;border-radius:8px;font-size:14px;font-weight:700;color:var(--muted);cursor:pointer}
+.plan-tabs button.selected{background:#303b22;color:var(--lime)}
+.plan-list{display:grid;gap:14px;margin-top:20px}
+.plan-item{display:flex;align-items:center;gap:18px;padding:14px;border:1px solid #353c30;border-radius:14px;background:#191d18}
+.plan-item>img{width:120px;height:88px;object-fit:cover;border-radius:9px;background:#293123}
+.plan-item-info{flex:1;min-width:0}
+.plan-item-info h2{font-size:23px;text-transform:uppercase;margin:0 0 4px}
+.plan-item-info p{font-size:14px;line-height:1.4}
+.plan-item-info .card-stats{margin-top:8px;padding-top:8px}
+.plan-item-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.plan-item-actions .secondary-action{padding:9px 12px;font-size:13px;cursor:pointer}
+.remove-workout{display:grid;place-items:center;width:36px;height:36px;border:1px solid #51584a;border-radius:8px;color:var(--muted);cursor:pointer}
+.remove-workout:hover{color:#ff9e90;border-color:#b5584c}
+.done-label{font:700 11px Arial,sans-serif;letter-spacing:0;color:var(--lime);background:#303b22;border-radius:20px;padding:4px 8px;vertical-align:middle}
+.empty-plan{margin-top:20px;display:flex;flex-direction:column;align-items:center;text-align:center;padding:44px 20px;border:1px dashed #424a3b;border-radius:14px;background:#171a16}
+.empty-plan>svg{color:var(--lime)}.empty-plan h2{font-size:32px;margin:12px 0 5px}
+@media(max-width:850px){.plan-item{flex-wrap:wrap}.plan-item-actions{width:100%}}
+@media(max-width:580px){.metric-grid{gap:8px}.metric-card{padding:12px;gap:7px;flex-direction:column;align-items:flex-start}.metric-icon{width:32px;height:32px}.metric-card strong{font-size:23px}.plan-item>img{width:80px;height:75px}.plan-item{gap:10px}.plan-item-info h2{font-size:18px}.plan-item-info .card-stats{gap:8px;font-size:11px}}

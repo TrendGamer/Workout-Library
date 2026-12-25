@@ -1,0 +1,22 @@
+# FitLog — Workout Library
+
+A responsive gym companion built with Next.js App Router, React, TypeScript, Tailwind CSS and Lucide icons.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000. Run `npm run build` to verify the production build.
+
+## Current milestone
+
+- Responsive navigation with active page links
+- Plan and saved count badges
+- Training hero with custom barbell illustration
+- Browse button linking to the library section
+- My Plan route scaffold
+
+Workout data, details, plan management, persistence and sorting are planned for later milestones.

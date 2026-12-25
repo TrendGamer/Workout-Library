@@ -18,5 +18,6 @@ Open http://localhost:3000. Run `npm run build` to verify the production build.
 - Training hero with custom barbell illustration
 - Browse button linking to the library section
 - My Plan route scaffold
+- Live workout cards with loading and retry states
 
-Workout data, details, plan management, persistence and sorting are planned for later milestones.
+Workout details, plan management, persistence and sorting are planned for later milestones.

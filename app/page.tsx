@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { ArrowDownRight, MoveDown } from "lucide-react";
+import { MoveDown } from "lucide-react";
+import { WorkoutLibrary } from "./workout-library";
 export default function Home() {
   return <main className="container">
     <section className="hero" aria-labelledby="hero-title">
@@ -15,7 +16,8 @@ export default function Home() {
       <div className="section-label"><span /> TRAINING COLLECTION</div>
       <h2 id="library-title">THE LIBRARY</h2>
       <p>Twelve lifts covering every major muscle group.</p>
-      <div className="pending"><ArrowDownRight size={22} /><span>Workout collection coming in the next update.</span></div>
+      <WorkoutLibrary />
     </section>
   </main>;
 }
+

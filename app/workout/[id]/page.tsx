@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Bookmark, CalendarPlus, ClipboardList } from "lucide-react";
+import { ArrowLeft, ClipboardList } from "lucide-react";
 import { getWorkouts } from "../../../lib/workouts";
+import { WorkoutActions } from "../../workout-actions";
 
 export default async function WorkoutDetails({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -38,12 +39,9 @@ export default async function WorkoutDetails({ params }: { params: Promise<{ id:
           <h2 id="instructions-title"><ClipboardList size={20} /> INSTRUCTIONS</h2>
           <ol>{workout.instructions.map((step, index) => <li key={index}><span>{String(index + 1).padStart(2, "0")}</span><p>{step}</p></li>)}</ol>
         </section>
-        <div className="detail-actions">
-          <button className="cta" disabled><CalendarPlus size={18} /> Add to today's plan</button>
-          <button className="secondary-action" disabled><Bookmark size={18} /> Save for later</button>
-        </div>
-        <p className="action-note">Plan and save actions will be enabled in the next update.</p>
+        <WorkoutActions id={workout.id} />
       </article>
     </div>
   </main>;
 }
+

@@ -97,3 +97,9 @@ h2{font-size:clamp(36px,4vw,56px);margin:12px 0 5px}
 .detail-actions button:disabled{opacity:.65;cursor:not-allowed}
 .action-note{font-size:13px;color:var(--muted);margin-top:10px}
 @media(max-width:800px){.detail-layout{grid-template-columns:1fr;gap:20px}.detail-visual{position:static;aspect-ratio:16/10}}
+
+.toast{position:fixed;z-index:20;bottom:24px;right:24px;display:flex;align-items:center;gap:10px;max-width:calc(100% - 32px);padding:14px 16px;background:#252e1d;border:1px solid #647c35;border-radius:10px;color:var(--text);box-shadow:0 8px 30px #0006;font-size:14px;font-weight:700}
+.toast>svg{color:var(--lime);flex-shrink:0}
+.toast button{cursor:pointer;color:var(--muted);padding:3px}
+.detail-actions button:disabled{opacity:.65;cursor:not-allowed}
+@media(max-width:580px){.toast{bottom:16px;right:16px}}

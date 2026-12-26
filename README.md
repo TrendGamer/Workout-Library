@@ -1,28 +1,48 @@
 # FitLog — Workout Library
 
-A responsive gym companion built with Next.js App Router, React, TypeScript, Tailwind CSS and Lucide icons.
+FitLog is a responsive gym companion for browsing workouts, saving lifts for later, and tracking today's training plan.
+
+## Technologies
+
+- Next.js App Router and React
+- TypeScript
+- Tailwind CSS and custom responsive styles
+- Lucide icons
+- Browser localStorage for training data
+
+## Features
+
+- Browse twelve workouts from the FitLog API in a responsive card grid
+- Sort workouts by duration, calories or rating
+- Open workout details with equipment, difficulty, sets, reps and instructions
+- Add up to five lifts to today's plan and save workouts for later
+- View live plan metrics, mark lifts done and remove entries
+- Receive toast feedback and retain selections across reloads
+- Use keyboard navigation and access a custom not-found page
 
 ## Run locally
+
+Use Node.js 22.18 or newer and npm.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000. Run `npm run build` to verify the production build.
+Open http://localhost:3000.
 
-## Current milestone
+## Verification
 
-- Responsive navigation and shared footer with keyboard skip link
-- Plan and saved count badges
-- Training hero with custom barbell illustration
-- Browse button linking to the library section
-- My Plan dashboard with live metrics, tabs and workout controls
-- Live workout cards with loading and retry states
+```bash
+npm test
+npm run build
+npm start
+```
 
-Workout detail pages include specifications and instructions. Plan and save actions now persist on this device, with live badges and toast feedback. The dashboard supports marking lifts done and removing planned or saved workouts. The library also supports sorting by duration, calories or rating.
+The production server also defaults to http://localhost:3000.
 
+## Data and deployment
 
+The server fetches workouts from the primary FitLog API and tries the alternative endpoint if the primary fails. An internet connection is required to load workout data and images. Plan and saved IDs are stored in the browser on the current device.
 
-
-
+Deploy to a Next.js-compatible host such as Vercel using the default build settings. No environment variables are required.

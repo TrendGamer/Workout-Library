@@ -13,7 +13,7 @@ Open http://localhost:3000. Run `npm run build` to verify the production build.
 
 ## Current milestone
 
-- Responsive navigation with active page links
+- Responsive navigation and shared footer with keyboard skip link
 - Plan and saved count badges
 - Training hero with custom barbell illustration
 - Browse button linking to the library section
@@ -21,6 +21,7 @@ Open http://localhost:3000. Run `npm run build` to verify the production build.
 - Live workout cards with loading and retry states
 
 Workout detail pages include specifications and instructions. Plan and save actions now persist on this device, with live badges and toast feedback. The dashboard supports marking lifts done and removing planned or saved workouts. The library also supports sorting by duration, calories or rating.
+
 
 
 

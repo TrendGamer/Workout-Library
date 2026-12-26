@@ -137,3 +137,14 @@ h2{font-size:clamp(36px,4vw,56px);margin:12px 0 5px}
 .sort-select svg{position:absolute;right:12px;pointer-events:none;color:var(--lime)}
 .sort-select select:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
 .library-toolbar + .workout-grid{margin-top:16px}
+
+body{min-height:100vh;display:flex;flex-direction:column}
+body>main{flex:1 0 auto}
+.site-footer{margin-top:auto;border-top:1px solid #30352b;background:#151815}
+.footer-inner{width:min(1320px,calc(100% - 80px));margin:0 auto;min-height:90px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.footer-inner .brand{font-size:24px}.footer-inner .brand-mark{width:34px;height:34px}
+.footer-inner p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.skip-link{position:fixed;top:8px;left:8px;z-index:50;transform:translateY(-150%);padding:10px 16px;border-radius:8px;background:var(--lime);color:#141a0c;font-weight:700}
+.skip-link:focus{transform:translateY(0)}
+button:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+@media(max-width:760px){.footer-inner{width:calc(100% - 32px);flex-wrap:wrap;min-height:0;padding:20px 0;gap:10px}.footer-inner p{font-size:13px}}

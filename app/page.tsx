@@ -2,7 +2,7 @@ import Image from "next/image";
 import { MoveDown } from "lucide-react";
 import { WorkoutLibrary } from "./workout-library";
 export default function Home() {
-  return <main className="container">
+  return <main id="main-content" className="container">
     <section className="hero" aria-labelledby="hero-title">
       <div className="hero-copy">
         <div className="eyebrow"><span /> WORKOUT LIBRARY</div>
@@ -20,4 +20,5 @@ export default function Home() {
     </section>
   </main>;
 }
+
 

@@ -1,11 +1,8 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Dumbbell } from "lucide-react";
+import { Brand } from "./brand";
 import { useTraining } from "./training-provider";
-function Brand() {
-  return <span className="brand"><span className="brand-mark"><Dumbbell size={23} strokeWidth={2.7} /></span><span>FIT<span className="accent">LOG</span></span></span>;
-}
 export function Navbar() {
   const path = usePathname();
   const { state } = useTraining();
@@ -18,4 +15,5 @@ export function Navbar() {
     <div className="badges"><Link className="badge plan" href="/my-plan">Plan <b>{state.plan.length}</b></Link><Link className="badge saved" href="/my-plan?tab=saved">Saved <b>{state.saved.length}</b></Link></div>
   </nav></header>;
 }
+
 

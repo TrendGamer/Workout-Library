@@ -37,7 +37,7 @@ export function PlanDashboard() {
   function selectTab(next: "plan" | "saved") {
     router.replace(next === "saved" ? "/my-plan?tab=saved" : "/my-plan", { scroll: false });
   }
-  return <main className="container simple-page plan-page">
+  return <main id="main-content" className="container simple-page plan-page">
     <div className="section-label"><span /> TRAINING LOG</div>
     <h1>MY PLAN</h1>
     <p>Cap of five lifts for today. Finish them, then load more.</p>
@@ -75,3 +75,4 @@ export function PlanDashboard() {
       })}</div>}
   </main>;
 }
+

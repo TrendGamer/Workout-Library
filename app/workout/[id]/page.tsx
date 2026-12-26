@@ -20,7 +20,7 @@ export default async function WorkoutDetails({ params }: { params: Promise<{ id:
     ["Calories", `${workout.caloriesBurned} kcal`],
     ["Rating", workout.rating],
   ];
-  return <main className="container detail-page">
+  return <main id="main-content" className="container detail-page">
     <Link className="back-link" href="/#library"><ArrowLeft size={17} /> Back to library</Link>
     <div className="detail-layout">
       <div className="detail-visual">
@@ -44,4 +44,5 @@ export default async function WorkoutDetails({ params }: { params: Promise<{ id:
     </div>
   </main>;
 }
+
 

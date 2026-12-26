@@ -10,7 +10,7 @@ export default function Home() {
         <p>FitLog is a dark, no-nonsense gym companion: pick a lift, lock it into today's plan, and watch the week's work add up.</p>
         <a className="cta" href="#library">BROWSE WORKOUTS <MoveDown size={19} strokeWidth={2.6} /></a>
       </div>
-      <div className="hero-art"><Image src="/training-plates.svg" alt="Illustration of a loaded barbell on a dark training floor" fill priority unoptimized /></div>
+      <div className="hero-art"><Image src="/banner.png" alt="Anatomical illustration of an athlete using a gym machine" sizes="(max-width: 760px) 100vw, 46vw" fill priority unoptimized /></div>
     </section>
     <section id="library" className="library" aria-labelledby="library-title">
       <div className="section-label"><span /> TRAINING COLLECTION</div>
@@ -20,5 +20,6 @@ export default function Home() {
     </section>
   </main>;
 }
+
 
 

@@ -46,3 +46,4 @@ The production server also defaults to http://localhost:3000.
 The server fetches workouts from the primary FitLog API and tries the alternative endpoint if the primary fails. An internet connection is required to load workout data and images. Plan and saved IDs are stored in the browser on the current device.
 
 Deploy to a Next.js-compatible host such as Vercel using the default build settings. No environment variables are required.
+
